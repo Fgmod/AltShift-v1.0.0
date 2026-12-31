@@ -47,7 +47,7 @@ The goal is simple: reduce manual layout switching while moving between a code e
 4. Run `altShift.exe`.
 
 **Download / distribution:**
-- Telegram channel: [@theEvil](https://t.me/carXa7)
+- Telegram channel: [@theEvil](@theEvil429)
 - Telegram bot: [@altshiftv1_bot](https://t.me/altshiftv1_bot)
 
 > This GitHub repository currently contains project documentation, not a verified downloadable release. A GitHub release will be linked here once a release package is published and tested.
